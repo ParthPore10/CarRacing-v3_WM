@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and local configuration
+.env
+.env.*
+!.env.example
+
+# Packaging and build output
+build/
+dist/
+*.egg-info/
+
+# Generated training artifacts
+Models/
+*.pt
+*.pth
+*.ckpt
+*.npz
+
+# Generated media and logs
+*.mp4
+*.avi
+*.mov
+logs/
+runs/
+wandb/
+
+# Editor settings
+.idea/
+.vscode/
+*.swp
+*~
