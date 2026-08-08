@@ -38,6 +38,7 @@ Models/
 
 # Generated media and logs
 *.mp4
+!Assests/*.mp4
 *.avi
 *.mov
 logs/

@@ -1945,3 +1945,18 @@ That separation is what made the entire World Models architecture much easier to
 ```
 
 The simplified World Models pipeline is therefore complete as a learning implementation.
+
+---
+
+# 59. Final Output
+
+The following video shows the final controller running in the `CarRacing-v3` environment:
+
+<video src="Assests/car_racing_world_model.mp4" controls width="720">
+  Your browser does not support embedded video. You can
+  <a href="Assests/car_racing_world_model.mp4">watch or download the final output here</a>.
+</video>
+
+[Watch or download the final output video](Assests/car_racing_world_model.mp4)
+
+This result demonstrates that the complete VAE, memory model, and controller pipeline works end to end. However, the controller was optimized for only 20 CMA-ES generations, so its behavior is not yet robust across all tracks. Computing more generations—with a larger search population and evaluation over more episodes—should produce a stronger and more consistent driving policy. This remains an important part of the project's future scope.
